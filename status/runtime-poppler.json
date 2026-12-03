@@ -1,8 +1,8 @@
 {
   "family": "runtime-poppler",
-  "release": "runtime-poppler-26.11.0-20261203.396",
-  "go": "26.11.0",
-  "digest": "sha256:40ef0771e9a13a414c81e45e31558d219c8944157700b2b35abe327b4a96a823",
+  "release": "runtime-poppler-26.12.0-20261203.400",
+  "go": "26.12.0",
+  "digest": "sha256:0c9dcb6ae69bb5ac83e45cf8d9e3643721895ad4678e6608bbaff076bd3a8ca9",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 29186962,
-      "installed": 72210557
+      "compressed": 29191384,
+      "installed": 72218909
     },
     "aarch64": {
-      "compressed": 27330517,
-      "installed": 78328154
+      "compressed": 27330522,
+      "installed": 78328474
     }
   },
   "key_packages": [
@@ -67,7 +67,7 @@
     "glibc-2.44-iconv-common 2.44-r31",
     "libstdc++ 16.2.0-r5",
     "openssl-4.0-libcrypto 4.0.4-r0",
-    "poppler 26.11.0-r0",
-    "poppler-utils 26.11.0-r0"
+    "poppler 26.12.0-r0",
+    "poppler-utils 26.12.0-r0"
   ]
 }
