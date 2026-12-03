@@ -1,8 +1,8 @@
 {
   "family": "runtime-poppler",
-  "release": "runtime-poppler-26.12.0-20261203.400",
+  "release": "runtime-poppler-26.12.0-20261203.406",
   "go": "26.12.0",
-  "digest": "sha256:0c9dcb6ae69bb5ac83e45cf8d9e3643721895ad4678e6608bbaff076bd3a8ca9",
+  "digest": "sha256:0db836cae7c9ef71b46febc35c0be02eedd789189c040f5cfb0603b942d28a65",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,16 +53,16 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 29191384,
-      "installed": 72218909
+      "compressed": 29171133,
+      "installed": 72207661
     },
     "aarch64": {
-      "compressed": 27330522,
-      "installed": 78328474
+      "compressed": 27305757,
+      "installed": 78317226
     }
   },
   "key_packages": [
-    "ca-certificates-bundle 20261020-r1",
+    "ca-certificates-bundle 20261118-r0",
     "glibc-2.44 2.44-r31",
     "glibc-2.44-iconv-common 2.44-r31",
     "libstdc++ 16.2.0-r5",

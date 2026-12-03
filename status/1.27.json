@@ -1,8 +1,8 @@
 {
   "family": "1.27",
-  "release": "1.27.4-20261203.402",
+  "release": "1.27.4-20261203.406",
   "go": "1.27.4",
-  "digest": "sha256:c4d83c608a28825686716b471057cdd0e1d7e7f7e0d5353d9e80a20e094b7e28",
+  "digest": "sha256:3ad938c7cb3411fc33d4079501d35094effbc7450bfee100a2458557bdd8b85b",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,16 +53,16 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 92462002,
-      "installed": 270101263
+      "compressed": 92489685,
+      "installed": 270083667
     },
     "aarch64": {
-      "compressed": 86926018,
-      "installed": 267078537
+      "compressed": 86912689,
+      "installed": 267067289
     }
   },
   "key_packages": [
-    "ca-certificates-bundle 20261020-r1",
+    "ca-certificates-bundle 20261118-r0",
     "git 2.56.1-r3",
     "glibc-2.44 2.44-r31",
     "glibc-2.44-iconv-common 2.44-r31",
