@@ -1,8 +1,8 @@
 {
   "family": "1.27-dev",
-  "release": "1.27.4-dev-20261203.406",
+  "release": "1.27.4-dev-20261203.410",
   "go": "1.27.4",
-  "digest": "sha256:bc4a356bff8b457095c15ceef998f64701eb7f5cdd1e7bd08be1496b7641d73d",
+  "digest": "sha256:4b7ddd2d539899842fff9eec58065ade1f901be3c5374d353655d95c8b515d15",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 293207034,
+      "compressed": 293207031,
       "installed": 804091596
     },
     "aarch64": {
-      "compressed": 274612060,
+      "compressed": 274612057,
       "installed": 857399003
     }
   },
