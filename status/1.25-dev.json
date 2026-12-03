@@ -1,8 +1,8 @@
 {
   "family": "1.25-dev",
-  "release": "1.25.14-dev-20261203.402",
+  "release": "1.25.14-dev-20261203.403",
   "go": "1.25.14",
-  "digest": "sha256:7fde096d2f8303705eedeaea6035fc303a95a0f1cd3e1b0b58e6561ade8ed21b",
+  "digest": "sha256:31a7e7b75c588586b8a63d8d9077dbb43ff775d4259336b7f536555f02e795da",
   "stig": {
     "x86_64": {
       "counts": {
@@ -27,16 +27,16 @@
     "x86_64": {
       "Critical": 1,
       "High": 8,
-      "Medium": 12,
-      "Low": 3,
+      "Medium": 10,
+      "Low": 2,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 1,
       "High": 8,
-      "Medium": 12,
-      "Low": 3,
+      "Medium": 10,
+      "Low": 2,
       "Negligible": 1,
       "Unknown": 0
     }
@@ -53,8 +53,8 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 282656854,
-      "installed": 769020398
+      "compressed": 282656855,
+      "installed": 769012333
     },
     "aarch64": {
       "compressed": 265048637,
