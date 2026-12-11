@@ -1,8 +1,8 @@
 {
   "family": "runtime-poppler",
-  "release": "runtime-poppler-26.12.0-20261210.518",
+  "release": "runtime-poppler-26.12.0-20261211.525",
   "go": "26.12.0",
-  "digest": "sha256:606ff79022fd5d6d359d313491911eb3bd343ba006300448d0307473b8be39b9",
+  "digest": "sha256:ea4d9481e5f744017bb467cc991738797ba093e39f7682e02df93f8b43129672",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 29198431,
+      "compressed": 29198441,
       "installed": 72302405
     },
     "aarch64": {
-      "compressed": 27365171,
+      "compressed": 27365105,
       "installed": 78434494
     }
   },
