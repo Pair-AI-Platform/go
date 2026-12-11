@@ -1,8 +1,8 @@
 {
   "family": "1.27-dev",
-  "release": "1.27.5-dev-20261210.518",
+  "release": "1.27.5-dev-20261211.531",
   "go": "1.27.5",
-  "digest": "sha256:88545cd1246d0c18418698838af6e4c2c97ce92db8fb8d0aaab084d77c87c2d7",
+  "digest": "sha256:25f1d7ed2d6b070d9788c99c66d649aa34bd9b2ea1a8dbb3e6996f3a111a34a2",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 293271316,
+      "compressed": 293271473,
       "installed": 804433146
     },
     "aarch64": {
-      "compressed": 274661010,
+      "compressed": 274660735,
       "installed": 857728347
     }
   },
@@ -73,7 +73,7 @@
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "make 4.4.1-r16",
-    "openssl-4.0-libcrypto 4.0.4-r2",
-    "openssl-4.0-libssl 4.0.4-r2"
+    "openssl-4.0-libcrypto 4.0.4-r4",
+    "openssl-4.0-libssl 4.0.4-r4"
   ]
 }
