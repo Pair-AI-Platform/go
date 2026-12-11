@@ -30,7 +30,7 @@
       "Medium": 4,
       "Low": 0,
       "Negligible": 0,
-      "Unknown": 0
+      "Unknown": 4
     },
     "aarch64": {
       "Critical": 1,
@@ -38,7 +38,7 @@
       "Medium": 4,
       "Low": 0,
       "Negligible": 0,
-      "Unknown": 0
+      "Unknown": 4
     }
   },
   "sbom": {
@@ -54,7 +54,7 @@
   "size": {
     "x86_64": {
       "compressed": 82012289,
-      "installed": 235088837
+      "installed": 235082489
     },
     "aarch64": {
       "compressed": 77464426,

@@ -9,7 +9,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <p>Go 1.25.14 (runtime). Tags: <code>1.25.14-20261211.526</code>, <code>1.25</code>, <code>1.25.14</code>. Index digest <code>sha256:cc010c650f0dac16dd3d50515b038c3695d33ca10bae028f2008eb7209b82d95</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
-<p>Critical: 1 · High: 8 · Medium: 4
+<p>Critical: 1 · High: 8 · Medium: 4 · Unknown: 4
  <span class="muted">(Grype)</span></p>
 <table><tr><th>ID</th><th>Severity</th><th>Package</th><th>Installed</th><th>Comes from</th><th>Fixed upstream in</th><th>Architectures</th></tr>
 <tr><td><a href="https://go.dev/cl/847187">GO-2026-6612</a></td><td class="Critical">Critical</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9</td><td>x86_64, aarch64</td></tr>
@@ -25,6 +25,10 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><a href="https://go.dev/cl/840925">GO-2026-6600</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9, 1.27.2</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/851047">GO-2026-6809</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.10, 1.27.3</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/862185">GO-2026-6859</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.11, 1.27.4</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://go.dev/cl/870223">GO-2026-7037</a></td><td class="Unknown">Unknown</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.12, 1.27.5</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://go.dev/cl/870224">GO-2026-7039</a></td><td class="Unknown">Unknown</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.12, 1.27.5</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://go.dev/cl/865947">GO-2026-7049</a></td><td class="Unknown">Unknown</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.12, 1.27.5</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://go.dev/cl/851666">GO-2026-7051</a></td><td class="Unknown">Unknown</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.12</td><td>x86_64, aarch64</td></tr>
 </table>
 <p class="muted">Comes from is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. Fixed upstream in is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.</p>
 <h2 id="sbom">SBOM</h2><p>One SPDX SBOM per architecture, also attached to the image as a signed attestation.</p>
