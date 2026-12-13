@@ -1,8 +1,8 @@
 {
   "family": "1.26-dev",
-  "release": "1.26.12-dev-20261213.559",
+  "release": "1.26.12-dev-20261213.560",
   "go": "1.26.12",
-  "digest": "sha256:8cb84c0a8a625ae3c799c60a17530264912e076399a1393f3940367519a037ad",
+  "digest": "sha256:cfaafc1eead4be50411c1d68f0afcc076a82643adf9ef6fb99dd26bac3bf86fc",
   "stig": {
     "x86_64": {
       "counts": {
