@@ -74,7 +74,7 @@ jobs:
         uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
         with:
           # renovate: datasource=github-releases depName=oras-project/oras
-          version: 1.4.0
+          version: 1.5.0
 
       # A record is released only if its tag was created on its digest (tags are the last step)
       - name: Published Images
