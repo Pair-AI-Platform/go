@@ -1,8 +1,8 @@
 {
   "family": "runtime-poppler",
-  "release": "runtime-poppler-26.12.0-20261215.593",
+  "release": "runtime-poppler-26.12.0-20261217.619",
   "go": "26.12.0",
-  "digest": "sha256:35e30949da046e492e380a94fe5a9bedd7d230b36a91b702082f4f9550907b06",
+  "digest": "sha256:c6ba2735dd291275575ec8a102c27053bda73053d92ceedf3c91f52e56d860e9",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,39 +26,39 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 0,
+      "High": 3,
       "Medium": 0,
-      "Low": 0,
+      "Low": 1,
       "Negligible": 0,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 0,
+      "High": 3,
       "Medium": 0,
-      "Low": 0,
+      "Low": 1,
       "Negligible": 0,
       "Unknown": 0
     }
   },
   "sbom": {
     "x86_64": {
-      "packages": 58,
-      "spdx_packages": 267
+      "packages": 61,
+      "spdx_packages": 277
     },
     "aarch64": {
-      "packages": 58,
-      "spdx_packages": 267
+      "packages": 61,
+      "spdx_packages": 277
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 29234463,
-      "installed": 72287951
+      "compressed": 29208275,
+      "installed": 72300234
     },
     "aarch64": {
-      "compressed": 27331908,
-      "installed": 78436368
+      "compressed": 27349714,
+      "installed": 78448659
     }
   },
   "key_packages": [
@@ -66,7 +66,7 @@
     "glibc-2.44 2.44-r35",
     "glibc-2.44-iconv-common 2.44-r35",
     "libstdc++ 16.2.0-r5",
-    "openssl-4.0-libcrypto 4.0.4-r4",
+    "openssl-4.0-libcrypto 4.0.4-r5",
     "poppler 26.12.0-r0",
     "poppler-utils 26.12.0-r0"
   ]

@@ -1,8 +1,8 @@
 {
   "family": "1.25-dev",
-  "release": "1.25.14-dev-20261216.605",
+  "release": "1.25.14-dev-20261217.619",
   "go": "1.25.14",
-  "digest": "sha256:fc8de021071177876a8be6a3d3c6f99e99e86f7bbd7325abf8d79ef2db50fd48",
+  "digest": "sha256:bb7f6e7533f0be6b5879afc50d9467cb3709ba50ff8c19dbfd3159c60008c704",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,39 +26,39 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 1,
-      "High": 10,
-      "Medium": 9,
-      "Low": 3,
+      "High": 13,
+      "Medium": 10,
+      "Low": 4,
       "Negligible": 1,
-      "Unknown": 1
+      "Unknown": 0
     },
     "aarch64": {
       "Critical": 1,
-      "High": 10,
-      "Medium": 9,
-      "Low": 3,
+      "High": 13,
+      "Medium": 10,
+      "Low": 4,
       "Negligible": 1,
-      "Unknown": 1
+      "Unknown": 0
     }
   },
   "sbom": {
     "x86_64": {
-      "packages": 78,
-      "spdx_packages": 352
+      "packages": 82,
+      "spdx_packages": 364
     },
     "aarch64": {
-      "packages": 78,
-      "spdx_packages": 352
+      "packages": 82,
+      "spdx_packages": 364
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 282785724,
-      "installed": 769134710
+      "compressed": 282687589,
+      "installed": 769158262
     },
     "aarch64": {
-      "compressed": 265059557,
-      "installed": 824402314
+      "compressed": 265103490,
+      "installed": 824417811
     }
   },
   "key_packages": [
@@ -73,7 +73,7 @@
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "make 4.4.1-r16",
-    "openssl-4.0-libcrypto 4.0.4-r4",
-    "openssl-4.0-libssl 4.0.4-r4"
+    "openssl-4.0-libcrypto 4.0.4-r5",
+    "openssl-4.0-libssl 4.0.4-r5"
   ]
 }

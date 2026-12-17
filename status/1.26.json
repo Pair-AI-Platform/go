@@ -1,8 +1,8 @@
 {
   "family": "1.26",
-  "release": "1.26.12-20261216.605",
+  "release": "1.26.12-20261217.619",
   "go": "1.26.12",
-  "digest": "sha256:abda73f93429f1c37dba7b57640b08531d8fd459985be25d46edae8d96f96c2e",
+  "digest": "sha256:cf7f611893ee36c25c2bed1fd5a9dfecbf80df7efade7cf00c93c7911ea574dd",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,39 +26,39 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 0,
+      "High": 3,
       "Medium": 0,
-      "Low": 0,
+      "Low": 1,
       "Negligible": 0,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 0,
+      "High": 3,
       "Medium": 0,
-      "Low": 0,
+      "Low": 1,
       "Negligible": 0,
       "Unknown": 0
     }
   },
   "sbom": {
     "x86_64": {
-      "packages": 45,
-      "spdx_packages": 206
+      "packages": 49,
+      "spdx_packages": 218
     },
     "aarch64": {
-      "packages": 45,
-      "spdx_packages": 206
+      "packages": 49,
+      "spdx_packages": 218
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 89276251,
-      "installed": 261021501
+      "compressed": 89272771,
+      "installed": 261030640
     },
     "aarch64": {
-      "compressed": 84156972,
-      "installed": 258575092
+      "compressed": 84160573,
+      "installed": 258590589
     }
   },
   "key_packages": [
@@ -67,7 +67,7 @@
     "glibc-2.44 2.44-r35",
     "glibc-2.44-iconv-common 2.44-r35",
     "go-1.26-upstream 1.26.12-r0",
-    "openssl-4.0-libcrypto 4.0.4-r4",
-    "openssl-4.0-libssl 4.0.4-r4"
+    "openssl-4.0-libcrypto 4.0.4-r5",
+    "openssl-4.0-libssl 4.0.4-r5"
   ]
 }
