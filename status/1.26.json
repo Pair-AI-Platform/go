@@ -1,8 +1,8 @@
 {
   "family": "1.26",
-  "release": "1.26.12-20261217.625",
+  "release": "1.26.12-20261217.628",
   "go": "1.26.12",
-  "digest": "sha256:380510f4047454b02d7fb88f9d6ff8b0075703fa7e7a4cc8855f9d93e9af9e5e",
+  "digest": "sha256:6c68bd2c16d280748111ae7107756d29570333a8c1e2fd0549a7104e90bfb36f",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,28 +44,28 @@
   "sbom": {
     "x86_64": {
       "packages": 49,
-      "spdx_packages": 218
+      "spdx_packages": 206
     },
     "aarch64": {
       "packages": 49,
-      "spdx_packages": 218
+      "spdx_packages": 206
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 89269027,
-      "installed": 261034736
+      "compressed": 89272515,
+      "installed": 261026189
     },
     "aarch64": {
-      "compressed": 84162051,
-      "installed": 258590589
+      "compressed": 84161839,
+      "installed": 258579840
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
     "git 2.56.1-r4",
-    "glibc-2.44 2.44-r35",
-    "glibc-2.44-iconv-common 2.44-r35",
+    "glibc-2.44 2.44-r36",
+    "glibc-2.44-iconv-common 2.44-r36",
     "go-1.26-upstream 1.26.12-r0",
     "openssl-4.0-libcrypto 4.0.4-r6",
     "openssl-4.0-libssl 4.0.4-r6"
