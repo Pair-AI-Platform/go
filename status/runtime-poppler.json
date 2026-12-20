@@ -1,8 +1,8 @@
 {
   "family": "runtime-poppler",
-  "release": "runtime-poppler-26.12.0-20261219.652",
+  "release": "runtime-poppler-26.12.0-20261220.668",
   "go": "26.12.0",
-  "digest": "sha256:b9adb1d07ae27a8bc4299cf2c1111f45156696fe8ec23be0cc0f9943c9650de4",
+  "digest": "sha256:7a5ec35e612705fed15507b2af48b730c65d1dd3ed424b3dc3da92f423e13a78",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 61,
-      "spdx_packages": 263
+      "spdx_packages": 259
     },
     "aarch64": {
       "packages": 61,
-      "spdx_packages": 263
+      "spdx_packages": 259
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 29200615,
-      "installed": 72294060
+      "compressed": 29201026,
+      "installed": 72291053
     },
     "aarch64": {
-      "compressed": 27348800,
-      "installed": 78440094
+      "compressed": 27349193,
+      "installed": 78437109
     }
   },
   "key_packages": [
