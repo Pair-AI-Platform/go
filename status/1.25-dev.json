@@ -1,8 +1,8 @@
 {
   "family": "1.25-dev",
-  "release": "1.25.14-dev-20261221.696",
+  "release": "1.25.14-dev-20261221.698",
   "go": "1.25.14",
-  "digest": "sha256:1d8a4525da58f1111019a7acf903ee39176ea990e8eee88e295e5e5f1f500f02",
+  "digest": "sha256:133b20e2d163a870be8f9cc26a1725dc5ec575a8ee2612014dbbc2c20a188180",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 82,
-      "spdx_packages": 336
+      "spdx_packages": 334
     },
     "aarch64": {
       "packages": 82,
-      "spdx_packages": 336
+      "spdx_packages": 334
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 282823709,
-      "installed": 769385303
+      "compressed": 282897017,
+      "installed": 769392310
     },
     "aarch64": {
-      "compressed": 265219381,
-      "installed": 824715499
+      "compressed": 265278802,
+      "installed": 824779961
     }
   },
   "key_packages": [
