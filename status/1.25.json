@@ -27,7 +27,7 @@
     "x86_64": {
       "Critical": 1,
       "High": 11,
-      "Medium": 5,
+      "Medium": 6,
       "Low": 2,
       "Negligible": 0,
       "Unknown": 0
@@ -35,7 +35,7 @@
     "aarch64": {
       "Critical": 1,
       "High": 11,
-      "Medium": 5,
+      "Medium": 6,
       "Low": 2,
       "Negligible": 0,
       "Unknown": 0

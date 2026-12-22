@@ -27,7 +27,7 @@
     "x86_64": {
       "Critical": 0,
       "High": 1,
-      "Medium": 0,
+      "Medium": 1,
       "Low": 1,
       "Negligible": 0,
       "Unknown": 0
@@ -35,7 +35,7 @@
     "aarch64": {
       "Critical": 0,
       "High": 1,
-      "Medium": 0,
+      "Medium": 1,
       "Low": 1,
       "Negligible": 0,
       "Unknown": 0
@@ -54,7 +54,7 @@
   "size": {
     "x86_64": {
       "compressed": 89389242,
-      "installed": 261208652
+      "installed": 261215001
     },
     "aarch64": {
       "compressed": 84244183,
