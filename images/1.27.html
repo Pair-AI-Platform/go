@@ -9,10 +9,14 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <p>Go 1.27.5 (runtime). Tags: <code>1.27.5-20261223.722</code>, <code>1.27</code>, <code>1.27.5</code>, <code>latest</code>. Index digest <code>sha256:8dcb7e68855cbfbb85fea389e072a0da5c1b247b10edf7d50adb6ffc77c2f982</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
-<p>Medium: 1
+<p>High: 2 · Medium: 3
  <span class="muted">(Grype)</span></p>
 <table><tr><th>ID</th><th>Severity</th><th>Package</th><th>Installed</th><th>Comes from</th><th>Fixed upstream in</th><th>Architectures</th></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154739">CVE-2026-154739</a></td><td class="High">High</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154740">CVE-2026-154740</a></td><td class="High">High</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152923">CVE-2026-152923</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154741">CVE-2026-154741</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154742">CVE-2026-154742</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 </table>
 <p class="muted">Comes from is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. Fixed upstream in is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.</p>
 <h2 id="sbom">SBOM</h2><p>One SPDX SBOM per architecture, also attached to the image as a signed attestation.</p>

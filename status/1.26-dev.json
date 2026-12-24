@@ -1,6 +1,6 @@
 {
   "family": "1.26-dev",
-  "release": "1.26.12-dev-20261223.722",
+  "release": "1.26.12-dev-20261224.730",
   "go": "1.26.12",
   "digest": "sha256:15d8e77e80fe65448723f0ddc916f27d437d925188e6de2888dcf89e8eaccb06",
   "stig": {
@@ -26,16 +26,16 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 0,
-      "Medium": 7,
+      "High": 2,
+      "Medium": 9,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 0,
-      "Medium": 7,
+      "High": 2,
+      "Medium": 9,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
