@@ -1,0 +1,833 @@
+{
+  "family": "1.25-dev",
+  "flavor": "dev",
+  "image": "ghcr.io/pair-ai-platform/go",
+  "release": "1.25.14-dev-20261225.738",
+  "floating": [
+    "1.25-dev",
+    "1.25.14-dev"
+  ],
+  "digest": "sha256:e4159e703067993baa9572d9f345de7c082b92679ba170ffbdcb4d2bb37ee91a",
+  "go": "1.25.14",
+  "first_release": false,
+  "key_packages": [
+    "binutils 2.47-r4",
+    "ca-certificates-bundle 20261118-r0",
+    "gcc 16.2.0-r5",
+    "git 2.98.0-r0",
+    "glibc-2.44 2.44-r39",
+    "glibc-2.44-dev 2.44-r39",
+    "glibc-2.44-iconv-common 2.44-r39",
+    "go-1.25-upstream 1.25.14-r0",
+    "libstdc++ 16.2.0-r5",
+    "libstdc++-dev 16.2.0-r5",
+    "make 4.4.1-r16",
+    "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
+    "openssl-4.0-libssl 4.0.5_git20261222-r0"
+  ],
+  "packages": {
+    "added": [],
+    "removed": [],
+    "updated": []
+  },
+  "scans": {
+    "x86_64": {
+      "digest": "sha256:e180d306fb9412c34b2e57d7f557c20ec6917c5e2b3cb6826cee1f29e7c14723",
+      "sbom": {
+        "packages": 82,
+        "spdx_packages": 334
+      },
+      "size": {
+        "compressed": 282872167,
+        "installed": 769404900
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 31,
+        "counts": {
+          "Critical": 1,
+          "High": 12,
+          "Medium": 14,
+          "Low": 3,
+          "Negligible": 1,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 1,
+          "High": 10,
+          "Medium": 5,
+          "Low": 1,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "GO-2026-6612",
+            "severity": "Critical",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847187"
+          },
+          {
+            "id": "CVE-2026-154739",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739"
+          },
+          {
+            "id": "CVE-2026-154740",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740"
+          },
+          {
+            "id": "GO-2026-6603",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847185"
+          },
+          {
+            "id": "GO-2026-6605",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847306"
+          },
+          {
+            "id": "GO-2026-6607",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "id": "GO-2026-6608",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "id": "GO-2026-6610",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/835145"
+          },
+          {
+            "id": "GO-2026-6611",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "id": "GO-2026-6613",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847311"
+          },
+          {
+            "id": "GO-2026-6617",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847188"
+          },
+          {
+            "id": "GO-2026-7037",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/870223"
+          },
+          {
+            "id": "GO-2026-7051",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/851666"
+          },
+          {
+            "id": "CVE-2025-15367",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367"
+          },
+          {
+            "id": "CVE-2026-115559",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115559"
+          },
+          {
+            "id": "CVE-2026-115791",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115791"
+          },
+          {
+            "id": "CVE-2026-116566",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116566"
+          },
+          {
+            "id": "CVE-2026-124249",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249"
+          },
+          {
+            "id": "CVE-2026-147483",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147483"
+          },
+          {
+            "id": "CVE-2026-152923",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152923"
+          },
+          {
+            "id": "CVE-2026-154741",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154741"
+          },
+          {
+            "id": "CVE-2026-154742",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154742"
+          },
+          {
+            "id": "GO-2026-6599",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/839866"
+          },
+          {
+            "id": "GO-2026-6600",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/840925"
+          },
+          {
+            "id": "GO-2026-6809",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.10",
+              "1.27.3"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/851047"
+          },
+          {
+            "id": "GO-2026-6859",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.11",
+              "1.27.4"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/862185"
+          },
+          {
+            "id": "GO-2026-7039",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/870224"
+          },
+          {
+            "id": "CVE-2026-103995",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103995"
+          },
+          {
+            "id": "CVE-2026-16052",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16052"
+          },
+          {
+            "id": "GO-2026-7049",
+            "severity": "Low",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/865947"
+          },
+          {
+            "id": "CVE-2026-19552",
+            "severity": "Negligible",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19552"
+          }
+        ]
+      }
+    },
+    "aarch64": {
+      "digest": "sha256:70f8346af11d8463f31c0ff9922257efba071fdb7259d4470d83e387f65f3bb8",
+      "sbom": {
+        "packages": 82,
+        "spdx_packages": 334
+      },
+      "size": {
+        "compressed": 265280694,
+        "installed": 824780389
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 31,
+        "counts": {
+          "Critical": 1,
+          "High": 12,
+          "Medium": 14,
+          "Low": 3,
+          "Negligible": 1,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 1,
+          "High": 10,
+          "Medium": 5,
+          "Low": 1,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "GO-2026-6612",
+            "severity": "Critical",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847187"
+          },
+          {
+            "id": "CVE-2026-154739",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739"
+          },
+          {
+            "id": "CVE-2026-154740",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740"
+          },
+          {
+            "id": "GO-2026-6603",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847185"
+          },
+          {
+            "id": "GO-2026-6605",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847306"
+          },
+          {
+            "id": "GO-2026-6607",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "id": "GO-2026-6608",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "id": "GO-2026-6610",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/835145"
+          },
+          {
+            "id": "GO-2026-6611",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "id": "GO-2026-6613",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847311"
+          },
+          {
+            "id": "GO-2026-6617",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/847188"
+          },
+          {
+            "id": "GO-2026-7037",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/870223"
+          },
+          {
+            "id": "GO-2026-7051",
+            "severity": "High",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/851666"
+          },
+          {
+            "id": "CVE-2025-15367",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367"
+          },
+          {
+            "id": "CVE-2026-115559",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115559"
+          },
+          {
+            "id": "CVE-2026-115791",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115791"
+          },
+          {
+            "id": "CVE-2026-116566",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116566"
+          },
+          {
+            "id": "CVE-2026-124249",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249"
+          },
+          {
+            "id": "CVE-2026-147483",
+            "severity": "Medium",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147483"
+          },
+          {
+            "id": "CVE-2026-152923",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152923"
+          },
+          {
+            "id": "CVE-2026-154741",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154741"
+          },
+          {
+            "id": "CVE-2026-154742",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154742"
+          },
+          {
+            "id": "GO-2026-6599",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/839866"
+          },
+          {
+            "id": "GO-2026-6600",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.9",
+              "1.27.2"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/840925"
+          },
+          {
+            "id": "GO-2026-6809",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.10",
+              "1.27.3"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/851047"
+          },
+          {
+            "id": "GO-2026-6859",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.11",
+              "1.27.4"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/862185"
+          },
+          {
+            "id": "GO-2026-7039",
+            "severity": "Medium",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/870224"
+          },
+          {
+            "id": "CVE-2026-103995",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103995"
+          },
+          {
+            "id": "CVE-2026-16052",
+            "severity": "Low",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16052"
+          },
+          {
+            "id": "GO-2026-7049",
+            "severity": "Low",
+            "package": "stdlib",
+            "version": "go1.25.14",
+            "fixed_in": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "source": "go-1.25-upstream 1.25.14-r0",
+            "url": "https://go.dev/cl/865947"
+          },
+          {
+            "id": "CVE-2026-19552",
+            "severity": "Negligible",
+            "package": "python-3.13",
+            "version": "3.13.18_git20261215-r0",
+            "fixed_in": [],
+            "source": "python-3.13 3.13.18_git20261215-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19552"
+          }
+        ]
+      }
+    }
+  }
+}
