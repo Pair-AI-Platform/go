@@ -1,8 +1,8 @@
 {
   "family": "1.26",
-  "release": "1.26.12-20261228.785",
+  "release": "1.26.12-20261229.793",
   "go": "1.26.12",
-  "digest": "sha256:b8c75c9b5501c3777b95dfdd14708e1e6096d6bab2731e9ef91e1f7a9c3c1079",
+  "digest": "sha256:f165d377c2abc203b119cca2915c346aa04172f6e78482854c3b50a44070af54",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 89397665,
+      "compressed": 89397724,
       "installed": 261213176
     },
     "aarch64": {
-      "compressed": 84233707,
+      "compressed": 84236544,
       "installed": 258909544
     }
   },
@@ -67,7 +67,7 @@
     "glibc-2.44 2.44-r39",
     "glibc-2.44-iconv-common 2.44-r39",
     "go-1.26-upstream 1.26.12-r0",
-    "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
-    "openssl-4.0-libssl 4.0.5_git20261222-r0"
+    "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
+    "openssl-4.0-libssl 4.0.5_git20261229-r0"
   ]
 }
