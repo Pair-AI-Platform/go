@@ -1,0 +1,280 @@
+{
+  "family": "runtime-poppler",
+  "flavor": "runtime",
+  "image": "ghcr.io/pair-ai-platform/go",
+  "release": "runtime-poppler-26.12.0-20261229.796",
+  "floating": [
+    "runtime-poppler",
+    "poppler"
+  ],
+  "digest": "sha256:604f75f5fd41ee5e819542bd1e16ed8e4eb215be1f50ba470190e958963783dc",
+  "go": "26.12.0",
+  "first_release": false,
+  "key_packages": [
+    "ca-certificates-bundle 20261118-r0",
+    "glibc-2.44 2.44-r39",
+    "glibc-2.44-iconv-common 2.44-r39",
+    "libstdc++ 16.2.0-r5",
+    "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
+    "poppler 26.12.0-r0",
+    "poppler-utils 26.12.0-r0"
+  ],
+  "packages": {
+    "added": [],
+    "removed": [],
+    "updated": [
+      [
+        "fontconfig-config",
+        "2.18.4-r0",
+        "2.19.0-r0"
+      ],
+      [
+        "libfontconfig1",
+        "2.18.4-r0",
+        "2.19.0-r0"
+      ]
+    ]
+  },
+  "scans": {
+    "x86_64": {
+      "digest": "sha256:a9d9aadbb97b4a49fe02f8cac4f780b1bc4b22dc267e8d291a2f752a26c9cc95",
+      "sbom": {
+        "packages": 61,
+        "spdx_packages": 255
+      },
+      "size": {
+        "compressed": 29221722,
+        "installed": 72313910
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 5,
+        "counts": {
+          "Critical": 0,
+          "High": 2,
+          "Medium": 3,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2026-154739",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739"
+          },
+          {
+            "id": "CVE-2026-154740",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740"
+          },
+          {
+            "id": "CVE-2026-152923",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152923"
+          },
+          {
+            "id": "CVE-2026-154741",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154741"
+          },
+          {
+            "id": "CVE-2026-154742",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154742"
+          }
+        ]
+      }
+    },
+    "aarch64": {
+      "digest": "sha256:be52bf028af0fb9a49fbd946e2bae23cde18327f5d9ebd33e8f4ee215d5d6190",
+      "sbom": {
+        "packages": 61,
+        "spdx_packages": 255
+      },
+      "size": {
+        "compressed": 27354213,
+        "installed": 78435316
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 5,
+        "counts": {
+          "Critical": 0,
+          "High": 2,
+          "Medium": 3,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2026-154739",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739"
+          },
+          {
+            "id": "CVE-2026-154740",
+            "severity": "High",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740"
+          },
+          {
+            "id": "CVE-2026-152923",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152923"
+          },
+          {
+            "id": "CVE-2026-154741",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154741"
+          },
+          {
+            "id": "CVE-2026-154742",
+            "severity": "Medium",
+            "package": "sqlite-libs",
+            "version": "3.55.0-r0",
+            "fixed_in": [],
+            "source": "sqlite-libs 3.55.0-r0",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154742"
+          }
+        ]
+      }
+    }
+  }
+}
