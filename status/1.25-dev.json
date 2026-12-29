@@ -1,8 +1,8 @@
 {
   "family": "1.25-dev",
-  "release": "1.25.14-dev-20261229.809",
+  "release": "1.25.14-dev-20261229.810",
   "go": "1.25.14",
-  "digest": "sha256:6791cc6df2743aeecfbef0fd126089c71ed3fbcbfb3d47ce9d730b8aa35fab1d",
+  "digest": "sha256:27a4e37a8f0cd407fb6738df4e2d5b0c29a761ba4d4eb7665e48b58ad34b7ec4",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 282972278,
-      "installed": 769728806
+      "compressed": 282972280,
+      "installed": 769720740
     },
     "aarch64": {
-      "compressed": 265349980,
+      "compressed": 265350028,
       "installed": 825056649
     }
   },
@@ -66,9 +66,9 @@
     "ca-certificates-bundle 20261118-r0",
     "gcc 16.2.0-r5",
     "git 2.98.0-r1",
-    "glibc-2.44 2.44-r40",
-    "glibc-2.44-dev 2.44-r40",
-    "glibc-2.44-iconv-common 2.44-r40",
+    "glibc-2.44 2.44-r41",
+    "glibc-2.44-dev 2.44-r41",
+    "glibc-2.44-iconv-common 2.44-r41",
     "go-1.25-upstream 1.25.14-r0",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
