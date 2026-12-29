@@ -5,8 +5,8 @@ table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.5rem 0}
 th,td{border:1px solid #d0d7de;padding:.35rem .6rem;text-align:left;vertical-align:top}
 th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-weight:600}
 .Medium{color:#9a6700;font-weight:600}.muted{color:#656d76}
-</style></head><body><h1>ghcr.io/pair-ai-platform/go:1.26.12-dev-20261229.798</h1>
-<p>Go 1.26.12 (dev). Tags: <code>1.26.12-dev-20261229.798</code>, <code>1.26-dev</code>, <code>1.26.12-dev</code>. Index digest <code>sha256:7c7e7f61278c141eb31bd0264c9de520991692811eee244ad527db3ed803c58b</code>.</p>
+</style></head><body><h1>ghcr.io/pair-ai-platform/go:1.26.12-dev-20261229.801</h1>
+<p>Go 1.26.12 (dev). Tags: <code>1.26.12-dev-20261229.801</code>, <code>1.26-dev</code>, <code>1.26.12-dev</code>. Index digest <code>sha256:6c50f3d74063e2a754ac19c15760c83e8e706fc93e7ae519c96652305ffc0057</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
 <p>High: 2 · Medium: 9 · Low: 2 · Negligible: 1
@@ -30,7 +30,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <p class="muted">Comes from is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. Fixed upstream in is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.</p>
 <h2 id="sbom">SBOM</h2><p>One SPDX SBOM per architecture, also attached to the image as a signed attestation.</p>
 <h3 id="sbom-x86_64">x86_64: 82 packages</h3>
-<p><a href="../sbom/1.26-dev/sbom-x86_64.spdx.json">Download sbom-x86_64.spdx.json</a> · 276.7 MB compressed, 758.7 MB installed</p>
+<p><a href="../sbom/1.26-dev/sbom-x86_64.spdx.json">Download sbom-x86_64.spdx.json</a> · 276.8 MB compressed, 758.8 MB installed</p>
 <table><tr><th>Package</th><th>Version</th><th>License</th></tr>
 <tr><td><code>PQC-MLDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
 <tr><td><code>PQC-MLKEM</code></td><td>1-r0</td><td>NIST-PD</td></tr>
@@ -52,7 +52,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>gmp</code></td><td>6.3.0-r14</td><td>LGPL-3.0-or-later OR GPL-2.0-or-later</td></tr>
 <tr><td><code>go-1.26-upstream</code></td><td>1.26.12-r0</td><td>BSD-3-Clause</td></tr>
 <tr><td><code>heimdal-libs</code></td><td>7.9.0-r0</td><td>BSD-3-Clause</td></tr>
-<tr><td><code>isl</code></td><td>0.28-r7</td><td>MIT</td></tr>
+<tr><td><code>isl</code></td><td>0.28.1-r0</td><td>MIT</td></tr>
 <tr><td><code>keyutils-libs</code></td><td>1.6.3-r42</td><td>GPL-2.0-or-later OR LGPL-2.0-or-later</td></tr>
 <tr><td><code>krb5-conf</code></td><td>1.0-r11</td><td>MIT</td></tr>
 <tr><td><code>krb5-libs</code></td><td>1.22.5-r0</td><td>MIT</td></tr>
@@ -78,7 +78,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>libpsl</code></td><td>0.23.3-r5</td><td>MIT</td></tr>
 <tr><td><code>libquadmath</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libselinux</code></td><td>3.12.1-r0</td><td>libselinux-1.0</td></tr>
-<tr><td><code>libsepol</code></td><td>3.12.1-r0</td><td>LGPL-2.1</td></tr>
+<tr><td><code>libsepol</code></td><td>3.12.2-r0</td><td>LGPL-2.1</td></tr>
 <tr><td><code>libstdc++</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libstdc++-dev</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libunistring</code></td><td>1.5-r1</td><td>GPL-2.0-or-later OR LGPL-3.0-or-later</td></tr>
@@ -116,7 +116,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>zlib</code></td><td>1.4-r1</td><td>MPL-2.0 AND MIT</td></tr>
 </table>
 <h3 id="sbom-aarch64">aarch64: 82 packages</h3>
-<p><a href="../sbom/1.26-dev/sbom-aarch64.spdx.json">Download sbom-aarch64.spdx.json</a> · 259.4 MB compressed, 810.2 MB installed</p>
+<p><a href="../sbom/1.26-dev/sbom-aarch64.spdx.json">Download sbom-aarch64.spdx.json</a> · 259.3 MB compressed, 810.2 MB installed</p>
 <table><tr><th>Package</th><th>Version</th><th>License</th></tr>
 <tr><td><code>PQC-MLDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
 <tr><td><code>PQC-MLKEM</code></td><td>1-r0</td><td>NIST-PD</td></tr>
@@ -138,7 +138,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>gmp</code></td><td>6.3.0-r14</td><td>LGPL-3.0-or-later OR GPL-2.0-or-later</td></tr>
 <tr><td><code>go-1.26-upstream</code></td><td>1.26.12-r0</td><td>BSD-3-Clause</td></tr>
 <tr><td><code>heimdal-libs</code></td><td>7.9.0-r0</td><td>BSD-3-Clause</td></tr>
-<tr><td><code>isl</code></td><td>0.28-r7</td><td>MIT</td></tr>
+<tr><td><code>isl</code></td><td>0.28.1-r0</td><td>MIT</td></tr>
 <tr><td><code>keyutils-libs</code></td><td>1.6.3-r42</td><td>GPL-2.0-or-later OR LGPL-2.0-or-later</td></tr>
 <tr><td><code>krb5-conf</code></td><td>1.0-r11</td><td>MIT</td></tr>
 <tr><td><code>krb5-libs</code></td><td>1.22.5-r0</td><td>MIT</td></tr>
@@ -164,7 +164,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>libpsl</code></td><td>0.23.3-r5</td><td>MIT</td></tr>
 <tr><td><code>libquadmath</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libselinux</code></td><td>3.12.1-r0</td><td>libselinux-1.0</td></tr>
-<tr><td><code>libsepol</code></td><td>3.12.1-r0</td><td>LGPL-2.1</td></tr>
+<tr><td><code>libsepol</code></td><td>3.12.2-r0</td><td>LGPL-2.1</td></tr>
 <tr><td><code>libstdc++</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libstdc++-dev</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libunistring</code></td><td>1.5-r1</td><td>GPL-2.0-or-later OR LGPL-3.0-or-later</td></tr>
