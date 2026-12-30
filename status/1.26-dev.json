@@ -1,8 +1,8 @@
 {
   "family": "1.26-dev",
-  "release": "1.26.12-dev-20261230.815",
+  "release": "1.26.12-dev-20261230.816",
   "go": "1.26.12",
-  "digest": "sha256:499a54e3825d63df9c36ba340d5f8ef5443f0c0606ce9f10333374ab6a00cb11",
+  "digest": "sha256:d60aa63a8021350877e0c5cad31173fd1f66dc839580d6be122cd319d298d862",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,16 +26,16 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 2,
-      "Medium": 9,
+      "High": 3,
+      "Medium": 10,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 2,
-      "Medium": 9,
+      "High": 3,
+      "Medium": 10,
       "Low": 2,
       "Negligible": 1,
       "Unknown": 0
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 82,
-      "spdx_packages": 322
+      "spdx_packages": 318
     },
     "aarch64": {
       "packages": 82,
-      "spdx_packages": 322
+      "spdx_packages": 318
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 290337167,
-      "installed": 795668854
+      "compressed": 290317767,
+      "installed": 795682075
     },
     "aarch64": {
-      "compressed": 272006567,
-      "installed": 849612732
+      "compressed": 272007088,
+      "installed": 849609717
     }
   },
   "key_packages": [

@@ -5,16 +5,17 @@ table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.5rem 0}
 th,td{border:1px solid #d0d7de;padding:.35rem .6rem;text-align:left;vertical-align:top}
 th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-weight:600}
 .Medium{color:#9a6700;font-weight:600}.muted{color:#656d76}
-</style></head><body><h1>ghcr.io/pair-ai-platform/go:1.25.14-dev-20261230.815</h1>
-<p>Go 1.25.14 (dev). Tags: <code>1.25.14-dev-20261230.815</code>, <code>1.25-dev</code>, <code>1.25.14-dev</code>. Index digest <code>sha256:27a4e37a8f0cd407fb6738df4e2d5b0c29a761ba4d4eb7665e48b58ad34b7ec4</code>.</p>
+</style></head><body><h1>ghcr.io/pair-ai-platform/go:1.25.14-dev-20261230.816</h1>
+<p>Go 1.25.14 (dev). Tags: <code>1.25.14-dev-20261230.816</code>, <code>1.25-dev</code>, <code>1.25.14-dev</code>. Index digest <code>sha256:84fc41861e97083047cb4ad2146f6e7640ba00669721cee2a5690e7dbc59c9b5</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
-<p>Critical: 1 · High: 12 · Medium: 14 · Low: 3 · Negligible: 1
+<p>Critical: 1 · High: 13 · Medium: 15 · Low: 3 · Negligible: 1
  <span class="muted">(Grype)</span></p>
 <table><tr><th>ID</th><th>Severity</th><th>Package</th><th>Installed</th><th>Comes from</th><th>Fixed upstream in</th><th>Architectures</th></tr>
 <tr><td><a href="https://go.dev/cl/847187">GO-2026-6612</a></td><td class="Critical">Critical</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154739">CVE-2026-154739</a></td><td class="High">High</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154740">CVE-2026-154740</a></td><td class="High">High</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157324">CVE-2026-157324</a></td><td class="High">High</td><td><code>busybox</code></td><td>1.38.0-r4</td><td><code>busybox 1.38.0-r4</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/847185">GO-2026-6603</a></td><td class="High">High</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/847306">GO-2026-6605</a></td><td class="High">High</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9, 1.27.2</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/847312">GO-2026-6607</a></td><td class="High">High</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9, 1.27.2</td><td>x86_64, aarch64</td></tr>
@@ -34,6 +35,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152923">CVE-2026-152923</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154741">CVE-2026-154741</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154742">CVE-2026-154742</a></td><td class="Medium">Medium</td><td><code>sqlite-libs</code></td><td>3.55.0-r0</td><td><code>sqlite-libs 3.55.0-r0</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157325">CVE-2026-157325</a></td><td class="Medium">Medium</td><td><code>busybox</code></td><td>1.38.0-r4</td><td><code>busybox 1.38.0-r4</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/839866">GO-2026-6599</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9, 1.27.2</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/840925">GO-2026-6600</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.9, 1.27.2</td><td>x86_64, aarch64</td></tr>
 <tr><td><a href="https://go.dev/cl/851047">GO-2026-6809</a></td><td class="Medium">Medium</td><td><code>stdlib</code></td><td>go1.25.14</td><td><code>go-1.25-upstream 1.25.14-r0</code></td><td>1.26.10, 1.27.3</td><td>x86_64, aarch64</td></tr>
@@ -91,7 +93,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>libldap-2.7</code></td><td>2.7.2-r2</td><td>OLDAP-2.8</td></tr>
 <tr><td><code>libnghttp2-14</code></td><td>1.72.0-r0</td><td>MIT</td></tr>
 <tr><td><code>libpcre2-8-0</code></td><td>10.50-r0</td><td>BSD-3-Clause</td></tr>
-<tr><td><code>libpkgconf8</code></td><td>3.0.11-r1</td><td>ISC</td></tr>
+<tr><td><code>libpkgconf8</code></td><td>3.0.12-r0</td><td>ISC</td></tr>
 <tr><td><code>libpsl</code></td><td>0.23.3-r5</td><td>MIT</td></tr>
 <tr><td><code>libquadmath</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libselinux</code></td><td>3.12.2-r0</td><td>libselinux-1.0</td></tr>
@@ -119,7 +121,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.5_git20261229-r0</td><td>Apache-2.0</td></tr>
 <tr><td><code>openssl-4.0-libssl</code></td><td>4.0.5_git20261229-r0</td><td>Apache-2.0</td></tr>
 <tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r1</td><td>Apache-2.0</td></tr>
-<tr><td><code>pkgconf</code></td><td>3.0.11-r1</td><td>ISC</td></tr>
+<tr><td><code>pkgconf</code></td><td>3.0.12-r0</td><td>ISC</td></tr>
 <tr><td><code>posix-cc-wrappers</code></td><td>2-r11</td><td>MIT</td></tr>
 <tr><td><code>py3-pip-wheel</code></td><td>26.3.1-r0</td><td>MIT</td></tr>
 <tr><td><code>python-3.13</code></td><td>3.13.18_git20261228-r0</td><td>PSF-2.0</td></tr>
@@ -177,7 +179,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>libldap-2.7</code></td><td>2.7.2-r2</td><td>OLDAP-2.8</td></tr>
 <tr><td><code>libnghttp2-14</code></td><td>1.72.0-r0</td><td>MIT</td></tr>
 <tr><td><code>libpcre2-8-0</code></td><td>10.50-r0</td><td>BSD-3-Clause</td></tr>
-<tr><td><code>libpkgconf8</code></td><td>3.0.11-r1</td><td>ISC</td></tr>
+<tr><td><code>libpkgconf8</code></td><td>3.0.12-r0</td><td>ISC</td></tr>
 <tr><td><code>libpsl</code></td><td>0.23.3-r5</td><td>MIT</td></tr>
 <tr><td><code>libquadmath</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libselinux</code></td><td>3.12.2-r0</td><td>libselinux-1.0</td></tr>
@@ -205,7 +207,7 @@ th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-w
 <tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.5_git20261229-r0</td><td>Apache-2.0</td></tr>
 <tr><td><code>openssl-4.0-libssl</code></td><td>4.0.5_git20261229-r0</td><td>Apache-2.0</td></tr>
 <tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r1</td><td>Apache-2.0</td></tr>
-<tr><td><code>pkgconf</code></td><td>3.0.11-r1</td><td>ISC</td></tr>
+<tr><td><code>pkgconf</code></td><td>3.0.12-r0</td><td>ISC</td></tr>
 <tr><td><code>posix-cc-wrappers</code></td><td>2-r11</td><td>MIT</td></tr>
 <tr><td><code>py3-pip-wheel</code></td><td>26.3.1-r0</td><td>MIT</td></tr>
 <tr><td><code>python-3.13</code></td><td>3.13.18_git20261228-r0</td><td>PSF-2.0</td></tr>
