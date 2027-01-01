@@ -1,8 +1,8 @@
 {
   "family": "1.27-dev",
-  "release": "1.27.5-dev-20261231.840",
+  "release": "1.27.5-dev-20270101.843",
   "go": "1.27.5",
-  "digest": "sha256:5aa909b3acf560bcfb8d7613a861da12449e2486f29f8ba2e7e630ee5b92c8f7",
+  "digest": "sha256:f08b2e496c41353667d91d2ebdce416b6b7d84a0f3a759bcd50afc06a9eb51ce",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,34 +44,34 @@
   "sbom": {
     "x86_64": {
       "packages": 82,
-      "spdx_packages": 318
+      "spdx_packages": 304
     },
     "aarch64": {
       "packages": 82,
-      "spdx_packages": 318
+      "spdx_packages": 304
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 293574872,
-      "installed": 805005453
+      "compressed": 293632460,
+      "installed": 805001075
     },
     "aarch64": {
-      "compressed": 274976124,
-      "installed": 858389454
+      "compressed": 274954867,
+      "installed": 858412995
     }
   },
   "key_packages": [
     "binutils 2.47-r4",
     "ca-certificates-bundle 20261118-r0",
-    "gcc 16.2.0-r5",
+    "gcc 16.2.0-r6",
     "git 2.98.0-r1",
     "glibc-2.44 2.44-r43",
     "glibc-2.44-dev 2.44-r43",
     "glibc-2.44-iconv-common 2.44-r43",
     "go-1.27-upstream 1.27.5-r0",
-    "libstdc++ 16.2.0-r5",
-    "libstdc++-dev 16.2.0-r5",
+    "libstdc++ 16.2.0-r6",
+    "libstdc++-dev 16.2.0-r6",
     "make 4.4.1-r16",
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
     "openssl-4.0-libssl 4.0.5_git20261229-r0"

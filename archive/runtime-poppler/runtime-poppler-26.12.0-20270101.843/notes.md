@@ -1,0 +1,62 @@
+## `ghcr.io/pair-ai-platform/go:runtime-poppler-26.12.0-20270101.843`
+
+Go static runtime with poppler-utils 26.12.0. Index digest `sha256:588aa1c4b03c00f613cbf6d99b293d1c3869ef7f73e75463208931a4ebe87b59`.
+Tags: `runtime-poppler-26.12.0-20270101.843`, `runtime-poppler`, `poppler`.
+
+### What changed
+
+| Package | From | To |
+| :--- | :--- | :--- |
+| `libgcc` | 16.2.0-r5 | 16.2.0-r6 |
+| `libstdc++` | 16.2.0-r5 | 16.2.0-r6 |
+
+### SBOM and size
+
+| Architecture | Packages (SBOM) | Compressed | Installed |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 61 | 27.9 MB | 69.0 MB |
+| aarch64 | 61 | 26.1 MB | 74.9 MB |
+
+Main components: `ca-certificates-bundle 20261118-r0`, `glibc-2.44 2.44-r43`, `glibc-2.44-iconv-common 2.44-r43`, `libstdc++ 16.2.0-r6`, `openssl-4.0-libcrypto 4.0.5_git20261229-r0`, `poppler 26.12.0-r0`, `poppler-utils 26.12.0-r0`.
+The SPDX SBOMs are attached to this release and to each image as signed attestations.
+
+### Scans
+
+| Architecture | Hardening profile, DISA GPOS SRG (applicable rules passed) | Not applicable | Vulnerabilities (C / H / M / L) |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 85 / 91 (93.4%) | 107 | 0 / 5 / 4 / 0 |
+| aarch64 | 85 / 91 (93.4%) | 107 | 0 / 5 / 4 / 0 |
+
+### Vulnerabilities
+
+| ID | Severity | Package | Installed | Comes from | Fixed upstream in | Architectures |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [CVE-2026-154739](https://nvd.nist.gov/vuln/detail/CVE-2026-154739) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154740](https://nvd.nist.gov/vuln/detail/CVE-2026-154740) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-157324](https://nvd.nist.gov/vuln/detail/CVE-2026-157324) | High | `busybox` | 1.38.0-r4 | `busybox 1.38.0-r4` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-157917](https://nvd.nist.gov/vuln/detail/CVE-2026-157917) | High | `openjpeg` | 2.5.4-r5 | `openjpeg 2.5.4-r5` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-157918](https://nvd.nist.gov/vuln/detail/CVE-2026-157918) | High | `openjpeg` | 2.5.4-r5 | `openjpeg 2.5.4-r5` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-152923](https://nvd.nist.gov/vuln/detail/CVE-2026-152923) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154741](https://nvd.nist.gov/vuln/detail/CVE-2026-154741) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154742](https://nvd.nist.gov/vuln/detail/CVE-2026-154742) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-157325](https://nvd.nist.gov/vuln/detail/CVE-2026-157325) | Medium | `busybox` | 1.38.0-r4 | `busybox 1.38.0-r4` | no fix yet | x86_64, aarch64 |
+
+*Comes from* is the Wolfi package that brings the affected code into the image; a library bundled inside the toolchain, for example, comes from that package. *Fixed upstream in* is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.
+
+Hardening-profile rules not passed (x86_64):
+
+- `SV-203649r971535_rule`: The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.
+- `SV-203739r987791_rule`: The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-203750r958912_rule`: The operating system must maintain the confidentiality and integrity of information during preparation for transmission.
+- `SV-203751r958914_rule`: The operating system must maintain the confidentiality and integrity of information during reception.
+- `SV-203776r959006_rule`: The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-263659r982563_rule`: The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.
+
+### Verify
+
+```sh
+cosign verify ghcr.io/pair-ai-platform/go:runtime-poppler-26.12.0-20270101.843 \
+  --certificate-identity-regexp '^https://github.com/Pair-AI-Platform/go/.github/workflows/build.yml@' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com
+gh attestation verify oci://ghcr.io/pair-ai-platform/go:runtime-poppler-26.12.0-20270101.843 --repo Pair-AI-Platform/go
+```
